@@ -359,6 +359,10 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
 .slide.divider { justify-content: center; align-items: center; text-align: center; }
 .divider .pnum { font-family: var(--head); font-weight: 800; font-size: 60px; letter-spacing: 6px; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
 .divider .pname { font-family: var(--head); font-weight: 800; font-size: 150px; line-height: 1.05; color: var(--indigo); margin: 0; }
+
+/* Repo links in kickers */
+.kicker a.repo { text-transform: none; letter-spacing: 0.3px; font-family: var(--mono); font-size: 16px; font-weight: 700; color: var(--accent-ink); text-decoration: none; border-bottom: 1.5px solid #fdba74; }
+.kicker a.repo:hover { border-bottom-color: var(--accent-ink); }
 </style>
 </head>
 <body>
@@ -501,7 +505,7 @@ the tests.
 <section class="slide" data-title="A ladder of autonomy">
   <div class="part"><b>Part 1</b> · How I code</div>
   <header>
-    <div class="kicker">My toolkit · ai-agent-coder</div>
+    <div class="kicker">My toolkit · <a class="repo" href="https://github.com/darrencroton/ai-agent-coder" target="_blank" rel="noopener">github.com/darrencroton/ai-agent-coder</a></div>
     <h2>Climb the ladder, keep the decisions</h2>
   </header>
   <div class="ladder">
@@ -609,7 +613,7 @@ the tests.
 <section class="slide" data-title="Stand behind the sentence">
   <div class="part"><b>Part 2</b> · How I write</div>
   <header>
-    <div class="kicker">My toolkit · ai-agent-science</div>
+    <div class="kicker">My toolkit · <a class="repo" href="https://github.com/darrencroton/ai-agent-science" target="_blank" rel="noopener">github.com/darrencroton/ai-agent-science</a></div>
     <h2>Can I stand behind this sentence?</h2>
     <p class="lead">For code, I ask to see the test output. For a paper, I ask to see the source.</p>
   </header>
@@ -1011,7 +1015,7 @@ responsible for published content, …</pre>
   });
 
   document.addEventListener("click", (e) => {
-    if (e.target.closest("#notes") || Date.now() - lastSwipe < 600) return;
+    if (e.target.closest("#notes, a") || Date.now() - lastSwipe < 600) return;
     if (e.clientX > window.innerWidth / 2) next(); else prev();
   });
 
