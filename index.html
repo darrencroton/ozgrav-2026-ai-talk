@@ -363,6 +363,25 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
 /* Repo links in kickers */
 .kicker a.repo { text-transform: none; letter-spacing: 0.3px; font-family: var(--mono); font-size: 16px; font-weight: 700; color: var(--accent-ink); text-decoration: none; border-bottom: 1.5px solid #fdba74; }
 .kicker a.repo:hover { border-bottom-color: var(--accent-ink); }
+
+/* What a coding agent looks like */
+.ag-pair { display: grid; grid-template-columns: 1fr 30px 1.12fr; gap: 12px; align-items: start; margin-top: 2px; }
+.ag-pair figcaption code { font-family: var(--mono); font-size: 20px; font-weight: 700; color: var(--accent-ink); background: var(--accent-soft); border: 1.5px solid #fdba74; border-radius: 6px; padding: 1px 8px; }
+.ag-pair figcaption q { font-family: var(--body); font-style: italic; font-weight: 700; font-size: 20px; color: var(--accent-ink); }
+.ag-pair figure { margin: 0; }
+.ag-pair figcaption { font-family: var(--head); font-weight: 800; font-size: 23px; color: var(--indigo-deep); margin-bottom: 10px; line-height: 1.2; }
+.ag-pair figcaption .step { display: block; font-family: var(--body); font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.ag-pair figcaption.agent .step { color: var(--accent-ink); }
+.ag-win { position: relative; border-radius: 10px; box-shadow: 0 10px 28px rgba(30,28,38,0.22); line-height: 0; }
+.ag-win img { width: 100%; display: block; border-radius: 10px; image-rendering: -webkit-optimize-contrast; }
+.ag-win .mark { position: absolute; border: 1.5px solid var(--accent); border-radius: 5px; }
+.ag-arrow { align-self: center; font-family: var(--head); font-weight: 800; font-size: 34px; color: var(--accent); text-align: center; margin-top: 40px; }
+.ag-strip { display: flex; align-items: center; gap: 24px; margin-top: auto; padding: 12px 24px; border-radius: var(--radius); background: var(--indigo-deep); }
+.ag-strip p { margin: 0; flex: 1; color: #e0e7ff; font-size: 20px; line-height: 1.38; }
+.ag-strip p strong { color: #fff; }
+.ag-strip .rule { flex: none; white-space: nowrap; font-size: 21px; background: #fff4e5; border-color: #fdba74; }
+[data-title="What is a coding agent?"] > header { margin-bottom: 8px; }
+[data-title="What is a coding agent?"] .ag-strip { margin-top: 16px; }
 </style>
 </head>
 <body>
@@ -691,6 +710,30 @@ responsible for published content, …</pre>
 <section class="slide divider" data-title="Part 3">
   <p class="pnum">Part 3</p>
   <p class="pname">Today</p>
+</section>
+
+<!-- 14b. What a coding agent looks like (for first-timers) -->
+<section class="slide" data-title="What is a coding agent?">
+  <div class="part"><b>Part 3</b> · Today</div>
+  <header>
+    <div class="kicker">Never used one? This is all it is</div>
+    <h2>What does a coding agent look like?</h2>
+  </header>
+  <div class="ag-pair">
+    <figure>
+      <figcaption><span class="step">Without an agent</span>You type <code>ls -l explorer</code></figcaption>
+      <div class="ag-win"><img src="talk-assets/terminal-you-type.png" alt="A terminal where the user has typed ls -l explorer and sees the file listing."><span class="mark" style="left: 14.5%; top: 13.8%; width: 12.8%; height: 4.9%;"></span></div>
+    </figure>
+    <div class="ag-arrow" aria-hidden="true">→</div>
+    <figure>
+      <figcaption class="agent"><span class="step">With an agent · Claude Code</span>You ask in plain English: <q>…show me the output.</q></figcaption>
+      <div class="ag-win"><img src="talk-assets/terminal-agent-types.png" alt="Claude Code in the same terminal: the user asks for ls -l on the explorer directory and to be shown the output; the agent runs it and shows the same listing."><span class="mark" style="left: 0.5%; top: 19.6%; width: 80.4%; height: 4.2%;"></span></div>
+    </figure>
+  </div>
+  <div class="ag-strip">
+    <p><strong>Same terminal, same result.</strong> But an agent also edits your files, runs your code and tests, reads the errors and tries again. That's how it will build Explorer.</p>
+    <span class="rule">Evidence, not narration</span>
+  </div>
 </section>
 
 <!-- 14. What you'll practise today -->
