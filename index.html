@@ -354,6 +354,11 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
 .rule-banner .src { display: block; margin-top: 4px; font-size: 14px; color: #a5b4fc; }
 .rule-banner .rule { flex: none; white-space: nowrap; font-size: 24px; background: #fff4e5; border-color: #fdba74; }
 .shot .img.win { height: 432px; background: #fff url("talk-assets/explorer-ppdot-window.png") top center / 100% auto no-repeat; }
+
+/* Part dividers */
+.slide.divider { justify-content: center; align-items: center; text-align: center; }
+.divider .pnum { font-family: var(--head); font-weight: 800; font-size: 60px; letter-spacing: 6px; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+.divider .pname { font-family: var(--head); font-weight: 800; font-size: 150px; line-height: 1.05; color: var(--indigo); margin: 0; }
 </style>
 </head>
 <body>
@@ -382,19 +387,19 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
   <div class="grid grow" style="grid-template-columns: 330px 1fr; gap: 40px;">
     <div class="grid" style="align-content: start; gap: 14px;">
       <div class="stat frag" data-frag="1"><div class="big">26 <small>of 58</small></div><p>have used an agent that <strong>edits files and runs code</strong> itself. 14 of them in the terminal, like Claude Code.</p></div>
-      <div class="stat frag" data-frag="1"><div class="big">24 <small>of 58</small></div><p>use AI for coding <strong>every day</strong>. Eight never have.</p></div>
+      <div class="stat frag" data-frag="1"><div class="big">24 <small>of 58</small></div><p>use AI for coding <strong>every day</strong>. Eight have never used it for coding.</p></div>
       <div class="stat frag" data-frag="1"><div class="big">33 <small>of 58</small></div><p>feel <strong>positive</strong> about AI in research (4 or 5 of 5). Nine lean against.</p></div>
     </div>
     <div style="display: flex; flex-direction: column;">
       <div class="frag" data-frag="2">
-        <p class="chart-title">How confident are you that you could use an agent productively on your own code right now?</p>
+        <p class="chart-title">How confident are you that you could use an agent productively on your own research code right now?</p>
         <p class="chart-sub">Number of people at each rating, 1 (not at all) to 5 (very). 57 of 58 answered.</p>
         <div class="grid g2" style="gap: 30px;">
           <div><svg id="conf-agent" viewBox="0 0 400 290" width="100%"></svg></div>
           <div><svg id="conf-chat" viewBox="0 0 400 290" width="100%"></svg></div>
         </div>
       </div>
-      <div class="callout frag" data-frag="2" style="margin-top: 12px;"><p><strong>Agent users report more confidence.</strong> They average 4.2, terminal-agent users 4.6, and those who haven't used AI for coding 1.9. So mix your groups: first-timers with daily users.</p></div>
+      <div class="callout frag" data-frag="2" style="margin-top: 12px;"><p><strong>Agent users report more confidence.</strong> They average 4.2, terminal-agent users 4.6, and those who've never used AI for coding 1.9. So mix your groups: first-timers with daily users.</p></div>
     </div>
   </div>
 </section>
@@ -409,7 +414,7 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
     <div style="display: flex; flex-direction: column;">
       <div class="frag" data-frag="1">
         <p class="chart-title">How often do you use AI for coding?</p>
-        <p class="chart-sub">Share of each career stage. 53 of 58 respondents; the 5 others are students and technical staff.</p>
+        <p class="chart-sub">Share of each career stage. 53 of 58 respondents; the 5 others are students and technical or professional staff.</p>
         <svg id="freq-stage" viewBox="0 0 760 300" width="100%"></svg>
       </div>
       <div class="callout frag" data-frag="3" style="margin-top: 22px;"><p><strong>Supervisors:</strong> the habits we practise today are the ones you'd want your students to use, with or without an agent.</p></div>
@@ -417,7 +422,7 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
     <div class="grid" style="align-content: start; gap: 10px;">
       <div class="stat frag" data-frag="1"><div class="big">14 <small>of 20</small></div><p>PhD students use AI for coding <strong>every day</strong>. Four of 15 permanent staff do, and five never have.</p></div>
       <div class="stat frag" data-frag="2"><div class="big">4.0 <small>vs 3.1</small></div><p>average <strong>confidence</strong> with an agent: PhD students against permanent staff.</p></div>
-      <div class="stat frag" data-frag="2"><div class="big">19 <small>of 57</small></div><p>want <strong>advice on supervising students</strong> who use AI. 13 of them are postdocs or staff.</p></div>
+      <div class="stat frag" data-frag="2"><div class="big">19 <small>of 57</small></div><p>want <strong>advice on supervising students</strong> who use AI. 13 of them are postdocs or permanent staff.</p></div>
     </div>
   </div>
 </section>
@@ -441,7 +446,7 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
         <svg id="wants" viewBox="0 0 520 166" width="100%"></svg>
       </div>
     </div>
-    <div style="display: flex; flex-direction: column; gap: 16px;">
+    <div style="display: flex; flex-direction: column; justify-content: center; gap: 26px;">
       <div class="card card-feature frag" data-frag="2" style="border-top-color: var(--accent);">
         <p class="chart-title" style="font-size: 27px; line-height: 1.3; margin: 0 0 16px;">So: how do you get real work from an agent, and stay in charge of it?</p>
         <ol class="steps">
@@ -451,14 +456,12 @@ ol.start li::before { content: counter(s); position: absolute; left: 20px; top: 
         </ol>
       </div>
       <div class="stat frag" data-frag="2"><div class="big">42 <small>of 58</small></div><p>picked <strong>losing skills</strong>, including 20 of the 26 agent users. It isn't only the sceptics.</p></div>
-      <div class="callout callout-warm frag" data-frag="3" style="margin-top: auto;"><p><strong>One of you told us:</strong> an agent on a computer linked to LIGO's control system started running code unprompted.</p></div>
     </div>
   </div>
 </section>
 
 <!-- 5. What would you ask to see? -->
 <section class="slide" data-title="What would you ask to see?">
-  <div class="part"><b>Part 1</b> · How I code</div>
   <header>
     <div class="kicker">An illustration</div>
     <h2>“Done!” What would you ask to see?</h2>
@@ -486,6 +489,12 @@ the tests.
     <p>“AI coding agents are strong implementers and unreliable narrators.”<span class="src">ai-agent-coder, docs/VISION.md</span></p>
     <span class="rule">Evidence, not narration</span>
   </div>
+</section>
+
+<!-- Divider: Part 1 -->
+<section class="slide divider" data-title="Part 1">
+  <p class="pnum">Part 1</p>
+  <p class="pname">How I code</p>
 </section>
 
 <!-- 6. A ladder of autonomy -->
@@ -590,6 +599,12 @@ the tests.
   </div>
 </section>
 
+<!-- Divider: Part 2 -->
+<section class="slide divider" data-title="Part 2">
+  <p class="pnum">Part 2</p>
+  <p class="pname">How I write</p>
+</section>
+
 <!-- 10. Can I stand behind this sentence? -->
 <section class="slide" data-title="Stand behind the sentence">
   <div class="part"><b>Part 2</b> · How I write</div>
@@ -668,6 +683,12 @@ responsible for published content, …</pre>
   <div class="banner frag" data-frag="2" style="margin-top: auto;"><p>It <strong>moves the cost from drafting to checking and deciding.</strong> And the deciding stays with you.</p></div>
 </section>
 
+<!-- Divider: Part 3 -->
+<section class="slide divider" data-title="Part 3">
+  <p class="pnum">Part 3</p>
+  <p class="pname">Today</p>
+</section>
+
 <!-- 14. What you'll practise today -->
 <section class="slide" data-title="What you'll practise">
   <div class="part"><b>Part 3</b> · Today</div>
@@ -676,10 +697,10 @@ responsible for published content, …</pre>
     <h2>What you'll practise today</h2>
   </header>
   <div class="map wide">
-    <div class="row frag" data-frag="1"><div class="q">Losing skills</div><div class="arrow">→</div><div class="a">You plan, decide and judge. Your own lists come first; the agent types.</div></div>
-    <div class="row frag" data-frag="1"><div class="q">Plausible but wrong</div><div class="arrow">→</div><div class="a">Look at every step. Name your own checks first, then inspect the tests, their output and an independent review.</div></div>
-    <div class="row frag" data-frag="1"><div class="q">Supervising students</div><div class="arrow">→</div><div class="a">The same habits, with four take-home skills and a one-page playbook.</div></div>
-    <div class="row frag" data-frag="1"><div class="q">Limits and risks</div><div class="arrow">→</div><div class="a">Claude Code's sandbox (on by default): the agent changes files only in the exercise folder and can't read your keys or credentials.</div></div>
+    <div class="row"><div class="q">Losing skills</div><div class="arrow">→</div><div class="a">You plan, decide and judge. Your own lists come first; the agent types.</div></div>
+    <div class="row"><div class="q">Plausible but wrong</div><div class="arrow">→</div><div class="a">Look at every step. Name your own checks first, then inspect the tests, their output and an independent review.</div></div>
+    <div class="row"><div class="q">Supervising students</div><div class="arrow">→</div><div class="a">The same habits, with four take-home skills and a one-page playbook.</div></div>
+    <div class="row"><div class="q">Limits and risks</div><div class="arrow">→</div><div class="a">Claude Code's sandbox (on by default): the agent changes files only in the exercise folder and can't read your keys or credentials.</div></div>
   </div>
   <div class="callout callout-warm" style="margin-top: 20px;"><p>One session can't settle whether skills last, or the costs to the environment, privacy and authorship. <strong>Let's talk about those at the end.</strong></p></div>
 </section>
@@ -722,8 +743,8 @@ responsible for published content, …</pre>
     <h2>Four habits, four levels</h2>
     <p class="lead">Today you practise it on code. The same loop works on prose: outline, draft, trace, read.</p>
   </header>
-  <div class="lv-row frag" data-frag="1"><div class="level"><div class="head" style="background: var(--indigo-deep);"><div class="n">Level 0</div><div class="t">Plan</div><span class="m">8 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> plan-code</span><p class="you"><span class="tag">You</span>Make the four decisions</p><p class="gate"><span class="tag">Gate</span>Plan with two steps, committed</p></div></div><div class="gatecol"><svg width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><line x1="2" y1="12" x2="36" y2="12" stroke="#5458c9" stroke-width="3"/><path d="M34,6 L42,12 L34,18 z" fill="#5458c9"/><rect x="13" y="5" width="13" height="13" transform="rotate(45 19.5 11.5)" fill="#ea580c" stroke="#fff" stroke-width="2"/></svg><span>GATE</span></div><div class="level"><div class="head" style="background: var(--indigo);"><div class="n">Level 1</div><div class="t">Build</div><span class="m">18 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> style-code</span><p class="you"><span class="tag">You</span>One step at a time: look in the browser, then ask the agent to commit</p><p class="gate"><span class="tag">Gate</span>Build checks pass, and a question only the plot can answer</p></div></div><div class="gatecol"><svg width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><line x1="2" y1="12" x2="36" y2="12" stroke="#5458c9" stroke-width="3"/><path d="M34,6 L42,12 L34,18 z" fill="#5458c9"/><rect x="13" y="5" width="13" height="13" transform="rotate(45 19.5 11.5)" fill="#ea580c" stroke="#fff" stroke-width="2"/></svg><span>GATE</span></div><div class="level"><div class="head" style="background: var(--indigo-mid);"><div class="n">Level 2</div><div class="t">Test</div><span class="m">8 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> test-code</span><p class="you"><span class="tag">You</span>Write your list of three first</p><p class="gate"><span class="tag">Gate</span>At least five tests, all passing</p></div></div><div class="gatecol"><svg width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><line x1="2" y1="12" x2="36" y2="12" stroke="#5458c9" stroke-width="3"/><path d="M34,6 L42,12 L34,18 z" fill="#5458c9"/><rect x="13" y="5" width="13" height="13" transform="rotate(45 19.5 11.5)" fill="#ea580c" stroke="#fff" stroke-width="2"/></svg><span>GATE</span></div><div class="level"><div class="head" style="background: var(--indigo-soft);"><div class="n">Level 3</div><div class="t">Review</div><span class="m">8 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> review-code</span><p class="you"><span class="tag">You</span>Guess two findings, then decide: fix, accept or reject, and why</p><p class="gate"><span class="tag">Gate</span>Build and tests still pass, review committed</p></div></div></div>
-  <svg class="frag" data-frag="2" viewBox="0 0 1136 90" width="1136" height="90" style="display: block; flex: none;" role="img" aria-label="A failing test sends you back to Build; so does a review finding, with a test that fails first.">
+  <div class="lv-row"><div class="level"><div class="head" style="background: var(--indigo-deep);"><div class="n">Level 0</div><div class="t">Plan</div><span class="m">8 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> plan-code</span><p class="you"><span class="tag">You</span>Make the four decisions</p><p class="gate"><span class="tag">Gate</span>Plan with two steps, committed</p></div></div><div class="gatecol"><svg width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><line x1="2" y1="12" x2="36" y2="12" stroke="#5458c9" stroke-width="3"/><path d="M34,6 L42,12 L34,18 z" fill="#5458c9"/><rect x="13" y="5" width="13" height="13" transform="rotate(45 19.5 11.5)" fill="#ea580c" stroke="#fff" stroke-width="2"/></svg><span>GATE</span></div><div class="level"><div class="head" style="background: var(--indigo);"><div class="n">Level 1</div><div class="t">Build</div><span class="m">18 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> style-code</span><p class="you"><span class="tag">You</span>One step at a time: look in the browser, then ask the agent to commit</p><p class="gate"><span class="tag">Gate</span>Build checks pass, and a question only the plot can answer</p></div></div><div class="gatecol"><svg width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><line x1="2" y1="12" x2="36" y2="12" stroke="#5458c9" stroke-width="3"/><path d="M34,6 L42,12 L34,18 z" fill="#5458c9"/><rect x="13" y="5" width="13" height="13" transform="rotate(45 19.5 11.5)" fill="#ea580c" stroke="#fff" stroke-width="2"/></svg><span>GATE</span></div><div class="level"><div class="head" style="background: var(--indigo-mid);"><div class="n">Level 2</div><div class="t">Test</div><span class="m">8 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> test-code</span><p class="you"><span class="tag">You</span>Write your list of three first</p><p class="gate"><span class="tag">Gate</span>At least five tests, all passing</p></div></div><div class="gatecol"><svg width="44" height="24" viewBox="0 0 44 24" aria-hidden="true"><line x1="2" y1="12" x2="36" y2="12" stroke="#5458c9" stroke-width="3"/><path d="M34,6 L42,12 L34,18 z" fill="#5458c9"/><rect x="13" y="5" width="13" height="13" transform="rotate(45 19.5 11.5)" fill="#ea580c" stroke="#fff" stroke-width="2"/></svg><span>GATE</span></div><div class="level"><div class="head" style="background: var(--indigo-soft);"><div class="n">Level 3</div><div class="t">Review</div><span class="m">8 min</span></div><div class="body"><span class="skill"><span class="skl">skill:</span> review-code</span><p class="you"><span class="tag">You</span>Guess two findings, then decide: fix, accept or reject, and why</p><p class="gate"><span class="tag">Gate</span>Build and tests still pass, review committed</p></div></div></div>
+  <svg viewBox="0 0 1136 90" width="1136" height="90" style="display: block; flex: none;" role="img" aria-label="A failing test sends you back to Build; so does a review finding, with a test that fails first.">
   <defs><marker id="ah-comb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
   <g fill="none" stroke="#ea580c" stroke-width="3" stroke-linejoin="round">
     <path d="M716,0 V12 Q716,20 708,20 H468 Q460,20 460,12 V4" marker-end="url(#ah-comb)"/>
@@ -778,7 +799,7 @@ responsible for published content, …</pre>
   const wants = [                      // 57 answered, up to two choices
     ["See what an agent can really do", 28],
     ["Habits for checking its work", 22],
-    ["Advice on supervising students", 19],
+    ["Advice for supervising students", 19],
     ["Its limits and risks", 16],
     ["Hands-on practice", 15]
   ];
@@ -863,7 +884,7 @@ responsible for published content, …</pre>
   }
 
   hist("conf-agent", confAgent, "#5458c9", "Have used a coding agent", "26 answered · average 4.2");
-  hist("conf-chat", confChat, "#ea580c", "Chat only, or not yet", "31 answered · average 3.0");
+  hist("conf-chat", confChat, "#ea580c", "No coding agent yet", "31 answered · average 3.0");
   hbar("worries", worries, "#ea580c", 32, 58);
   hbar("wants", wants, "#5458c9", 32, 57);
   stacked("freq-stage", freqByStage, freqKeys, freqColors);

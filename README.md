@@ -4,7 +4,7 @@ Slides for a 30-minute talk at the 2026 OzGrav Annual Retreat (Sydney, 3 Decembe
 
 **View the slides:** https://darrencroton.github.io/ozgrav-2026-ai-talk/
 
-Use the arrow keys or space to move through the slides, and F for full screen. Slide 14 embeds the finished Explorer page live: click into it to explore, then move the mouse off it (or press →) to carry on.
+Use the arrow keys or space to move through the slides, and F for full screen. Slide 17 embeds the finished Explorer page live: click into it to explore, then move the mouse off it (or press →) to carry on.
 
 Darren Croton, Centre for Astrophysics and Supercomputing, Swinburne University of Technology.
 
